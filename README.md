@@ -2,10 +2,9 @@
 
 # Davi Gomes
 
-**Estudante de Direito na USP**  
-É verdade, sem mentira, certo e muito verdadeiro.
+**Estudante de Direito na USP · Técnico em Informática pelo IFSP**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Davi_Gomes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/davi-gomes-a032b8302)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Davi_Gomes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davi-gomes-a032b8302)
 [![GitHub](https://img.shields.io/badge/GitHub-Davigss-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Davigss)
 [![Instagram](https://img.shields.io/badge/Instagram-dav__gss-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dav_gss)
 
@@ -15,7 +14,17 @@
 
 ## Sobre mim
 
-Sou Davi Gomes. Atualmente estudo Direito na Universidade de São Paulo (USP), mas minha trajetória também passa pela tecnologia: antes disso, construí uma base estudando Informática no IFSP e sigo usando a programação como espaço de curiosidade, criação e estudo.
+Estudo Direito na Faculdade de Direito da USP e me formei em Informática no IFSP. Na área jurídica, trabalho com pesquisa, redação de minutas e acompanhamento de processos. Na tecnologia, gosto de criar ferramentas para problemas do dia a dia, como um painel que permite acompanhar uma rodada de bingo sem perder as marcações ao recarregar a página.
+
+## Projetos em destaque
+
+| Projeto | O que faz | Tecnologias |
+| --- | --- | --- |
+| [FindMyCar](https://github.com/Gizetto61/FindMyCar) | Projeto em equipe do IFSP que recomenda veículos com base nas preferências do usuário. Na apresentação, fiquei responsável pelas regras de negócio e pelos requisitos de usabilidade, desempenho e compatibilidade. | Python, Flask, MySQL |
+| [Painel de Bingo](https://github.com/Davigss/painel-bingo) | Painel de 75 números para bingo presencial. Quem conduz a rodada marca os números sorteados e pode exibi-los ao público com o tipo da rodada e o prêmio. O navegador salva a rodada para retomar após recarregar a página. A versão portátil abre sem instalação. | HTML, CSS, JavaScript |
+| [Stats.movie](https://github.com/stats-movie/stats-movie) | Projeto em equipe para registrar filmes assistidos e acompanhar estatísticas e rankings. | Python, Flask |
+| [QuickMotors](https://github.com/ferr-ffk/quickmotors-2023) | Projeto integrador do IFSP, feito em equipe: um fórum para aproximar quem tem dúvidas sobre carros e motos de mecânicos. | React, TypeScript, Vite |
+| [PatasAmigas](https://github.com/Gizetto61/Projeto_LP2-Quirino) | Projeto acadêmico de terminal para organizar cadastros e processos de adoção de animais. | Java |
 
 ## O que me interessa
 
@@ -48,15 +57,6 @@ Sou Davi Gomes. Atualmente estudo Direito na Universidade de São Paulo (USP), m
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 
 </div>
-
-## Alguns projetos
-
-| Projeto | O que é |
-| --- | --- |
-| [FindMyCar](https://github.com/Gizetto61/FindMyCar) | Aplicação web feita no curso técnico em Informática do IFSP para recomendar o carro ideal, usando Flask, Python e MySQL. |
-| [PatasAmigas](https://github.com/Gizetto61/Projeto_LP2-Quirino) | Projeto de Linguagem de Programação 2 em Java, pensado para organizar cadastros e processos de adoção de animais via terminal. |
-| [Stats.movie](https://github.com/stats-movie) | Projeto colaborativo sobre cinema e estatísticas, juntando tecnologia, dados e curiosidade por audiovisual. |
-| [Painel de Bingo](https://github.com/Davigss/painel-bingo) | Um painel web para bingo presencial, feito para funcionar localmente, com versão portátil, desktop e deploy estático. |
 
 ## Música
 
