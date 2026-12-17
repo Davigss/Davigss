@@ -30,4 +30,4 @@ Painel web de 75 números para eventos presenciais. Quem conduz a rodada marca o
 
 ## Links
 
-[LinkedIn](https://www.linkedin.com/in/davi-gomes-a032b8302) · [Instagram](https://www.instagram.com/dav_gss) · [Last.fm](https://www.last.fm/user/Dav_gss)
+[LinkedIn](https://www.linkedin.com/in/davi-gomes-a032b8302) · [Instagram](https://www.instagram.com/dav_gss)
