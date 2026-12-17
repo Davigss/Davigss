@@ -1,77 +1,33 @@
-<div align="center">
-
 # Davi Gomes
 
-**Estudante de Direito na USP · Técnico em Informática pelo IFSP**
+**Estudante de Direito na USP | Técnico em Informática pelo IFSP**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Davi_Gomes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davi-gomes-a032b8302)
-[![GitHub](https://img.shields.io/badge/GitHub-Davigss-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Davigss)
-[![Instagram](https://img.shields.io/badge/Instagram-dav__gss-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dav_gss)
-
-</div>
-
----
-
-## Sobre mim
-
-Estudo Direito na Faculdade de Direito da USP e me formei em Informática no IFSP. Na área jurídica, trabalho com pesquisa, redação de minutas e acompanhamento de processos. Na tecnologia, gosto de criar ferramentas para problemas do dia a dia, como um painel que permite acompanhar uma rodada de bingo sem perder as marcações ao recarregar a página.
+Estudo Direito na Faculdade de Direito da USP e atuo com pesquisa jurídica, elaboração de minutas e acompanhamento de processos. Minha formação em Informática me levou a trabalhar com desenvolvimento web, bancos de dados e automação de rotinas em e-commerce. Neste perfil, reúno projetos acadêmicos e ferramentas voltadas a necessidades do dia a dia.
 
 ## Projetos em destaque
 
-| Projeto | O que faz | Tecnologias |
-| --- | --- | --- |
-| [FindMyCar](https://github.com/Gizetto61/FindMyCar) | Projeto em equipe do IFSP que recomenda veículos com base nas preferências do usuário. Na apresentação, fiquei responsável pelas regras de negócio e pelos requisitos de usabilidade, desempenho e compatibilidade. | Python, Flask, MySQL |
-| [Painel de Bingo](https://github.com/Davigss/painel-bingo) | Painel de 75 números para bingo presencial. Quem conduz a rodada marca os números sorteados e pode exibi-los ao público com o tipo da rodada e o prêmio. O navegador salva a rodada para retomar após recarregar a página. A versão portátil abre sem instalação. | HTML, CSS, JavaScript |
-| [Stats.movie](https://github.com/stats-movie/stats-movie) | Projeto em equipe para registrar filmes assistidos e acompanhar estatísticas e rankings. | Python, Flask |
-| [QuickMotors](https://github.com/ferr-ffk/quickmotors-2023) | Projeto integrador do IFSP, feito em equipe: um fórum para aproximar quem tem dúvidas sobre carros e motos de mecânicos. | React, TypeScript, Vite |
-| [PatasAmigas](https://github.com/Gizetto61/Projeto_LP2-Quirino) | Projeto acadêmico de terminal para organizar cadastros e processos de adoção de animais. | Java |
+### [FindMyCar](https://github.com/Gizetto61/FindMyCar)
+Sistema web de recomendação de veículos desenvolvido em equipe no IFSP. A aplicação usa as preferências do usuário para sugerir modelos. Na apresentação do projeto, fiquei responsável por explicar as regras de negócio e os requisitos de usabilidade, desempenho e compatibilidade.
 
-## O que me interessa
+**Tecnologias:** Python, Flask e MySQL.
 
-- Direito, sociedade, política, cultura e as formas como tudo isso se encontra no cotidiano.
-- Tecnologia como ferramenta de organização, expressão e resolução de problemas.
-- Projetos simples, funcionais e feitos com atenção ao detalhe.
-- Música brasileira, especialmente rap, samba e MPB.
+### [Painel de Bingo](https://github.com/Davigss/painel-bingo)
+Painel web de 75 números para eventos presenciais. Quem conduz a rodada marca os números sorteados e pode projetar o painel para que o público acompanhe as marcações e veja o prêmio em disputa. A rodada é salva no próprio navegador, o que permite retomar de onde parou se a página for recarregada. A versão portátil funciona sem instalação.
 
-## Tecnologia por aqui
+**Tecnologias:** HTML, CSS e JavaScript.
 
-<div align="center">
+## Outros projetos
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=000000)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+- **[Stats.movie](https://github.com/stats-movie/stats-movie):** aplicação colaborativa para registrar filmes assistidos e acompanhar estatísticas e rankings, em Python e Flask.
+- **[QuickMotors](https://github.com/ferr-ffk/quickmotors-2023):** projeto integrador do IFSP, desenvolvido em equipe, para conectar pessoas com dúvidas automotivas a mecânicos. Usa React, TypeScript e Vite.
+- **[PatasAmigas](https://github.com/Gizetto61/Projeto_LP2-Quirino):** projeto acadêmico em Java para organizar cadastros e processos de adoção de animais pelo terminal.
 
-</div>
+## Ferramentas
 
-<div align="center">
+**Linguagens:** Python, Java, C e JavaScript  
+**Desenvolvimento web e dados:** HTML, CSS, Flask, SQL e MySQL  
+**Ambiente de trabalho:** Git, GitHub, Linux, PowerShell e Vercel
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=000000)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+## Links
 
-</div>
-
-## Música
-
-<div align="center">
-
-[![Últimas músicas escutadas](https://lastfm-recently-played.vercel.app/api?user=Dav_gss&width=600&header_size=none&loved=true&loved_style=3)](https://www.last.fm/user/Dav_gss)
-
-</div>
-
----
-
-<div align="center">
-
-Obrigado pela visita.
-
-**Rap é compromisso.**
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/davi-gomes-a032b8302) · [Instagram](https://www.instagram.com/dav_gss) · [Last.fm](https://www.last.fm/user/Dav_gss)
